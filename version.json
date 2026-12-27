@@ -1,8 +1,8 @@
 {
-  "code": 16,
-  "name": "1.6",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-1.6.apk",
-  "sha256": "bb7c6e810570689dc60442f9c7875c3f3e5026420365fa055c456eccfbcdf216",
-  "size": 6164152,
-  "notes": "Recorrido de 24 h en el mapa, cronología de lugares y trayectos, avisos de batería baja, historial configurable y búsqueda de actualizaciones al abrir y a mano."
+  "code": 15,
+  "name": "1.5",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-1.5.apk",
+  "sha256": "bcb1238472585da564109249b6eb92637b8703069907ce2932f5c7cb47c03cd1",
+  "size": 6157852,
+  "notes": "Panel con la lista de móviles y dónde está cada uno, wifi o datos, avisos de batería baja y tabla de distancias."
 }
