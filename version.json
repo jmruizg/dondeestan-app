@@ -1,8 +1,8 @@
 {
-  "code": 17,
-  "name": "1.7",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-1.7.apk",
-  "sha256": "d4f5175f2fe23036bafbdacf4e2b49df4492d1ded5a1e3124131d5dc9e518317",
-  "size": 6165224,
-  "notes": "Recorrido de 24 h en el mapa, cronología de lugares y trayectos, avisos de batería baja, historial que se borra solo y búsqueda de actualizaciones al abrir y a mano."
+  "code": 18,
+  "name": "1.8",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-1.8.apk",
+  "sha256": "53be591d413176673cc229da938cedf642413455a9e56fc7c471749c52430f07",
+  "size": 6173108,
+  "notes": "Cronología por días con lugares, trayectos con mini-mapa y velocidad, batería y eventos; «Acompáñame» visible para los padres y registrado en el historial."
 }
