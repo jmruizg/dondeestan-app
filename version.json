@@ -1,8 +1,8 @@
 {
-  "code": 14,
-  "name": "1.4",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-1.4.apk",
-  "sha256": "ca0e14f943ff57ea658cb37cb32e0e220deb8f84911c55ada2dcd90a1358053e",
-  "size": 6155272,
-  "notes": "Botón para silenciar el aviso, bocadillos en abanico, móvil del menor sin ajustes, menú en la esquina, panel plegable, horario por móvil y actualizaciones automáticas."
+  "code": 15,
+  "name": "1.5",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-1.5.apk",
+  "sha256": "bcb1238472585da564109249b6eb92637b8703069907ce2932f5c7cb47c03cd1",
+  "size": 6157852,
+  "notes": "Panel con la lista de móviles y dónde está cada uno, wifi o datos, avisos de batería baja y tabla de distancias."
 }
