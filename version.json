@@ -1,8 +1,8 @@
 {
-  "code": 31,
-  "name": "2.11",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/5e977a8f7f6b16a460c6b43e4b69fb64735c14c0/DondeEstan-2.11.apk",
-  "sha256": "e5264986ddd07361ec62ba41797d122c3f634bd5ccb1fcc11879226520bac9be",
-  "size": 6203384,
-  "notes": "Un padre puede actualizar la app de otro móvil en remoto, y zonas más pequeñas (radio desde 30 m, editables, con detección mejorada)."
+  "code": 32,
+  "name": "2.12",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/5e4b9bebb8b6f7cf56d00061c92f1ada93bf0a32/DondeEstan-2.12.apk",
+  "sha256": "10ec9e8edc3f8f24ad27dbec2c9214d0684637d87b1038f07ef46b8961888344",
+  "size": 6209324,
+  "notes": "Widget para el móvil del padre con una fila por hijo (lugar, hora y batería), botón de actualizar y acceso directo a cada uno."
 }
