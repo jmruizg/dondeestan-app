@@ -1,8 +1,8 @@
 {
-  "code": 24,
-  "name": "2.4",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-2.4.apk",
-  "sha256": "511d633865c41a487beb840a7a699641e0da66790a350407aa7a1147d2026041",
-  "size": 6187036,
-  "notes": "Con un móvil seleccionado, el mapa le sigue en directo y la línea del recorrido crece sola; el botón de centrar vuelve a seguirle."
+  "code": 25,
+  "name": "2.5",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-2.5.apk",
+  "sha256": "7d524ea4565830baa035cc8350568a0f0745a1daeff90e167cd1ef41c7e54004",
+  "size": 6189408,
+  "notes": "Los menús (Opciones, Familia, ficha y ajustes de un móvil) pasan a pantalla casi completa con scroll."
 }
