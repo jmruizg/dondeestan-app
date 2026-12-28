@@ -1,8 +1,8 @@
 {
-  "code": 22,
-  "name": "2.2",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-2.2.apk",
-  "sha256": "652ec6e845f21f0cdd0189f1bcc5a12ec09254a517731e02c78721bfa2fdb2c7",
-  "size": 6180448,
-  "notes": "Los padres también pueden mandarse Acompáñame y SOS entre ellos, y más zoom inicial en el mapa."
+  "code": 23,
+  "name": "2.3",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-2.3.apk",
+  "sha256": "6336113a92d2711fd26d14629e3674fa1595b4e40d671aae2aab221a5dc1fb2a",
+  "size": 6186108,
+  "notes": "Zonas compartidas en la familia con wifi opcional, «Acompáñame» con zona de destino, y franjas horarias ordenadas y en vista gráfica."
 }
