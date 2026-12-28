@@ -1,8 +1,8 @@
 {
-  "code": 30,
-  "name": "2.10",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/f67580d0e673c4554f92ce5432b652a7df3d1579/DondeEstan-2.10.apk",
-  "sha256": "42bffd8cfc20d50a35ad53082df7190bcf3d26b44456eb4c049b4f8162dfe503",
-  "size": 6197052,
-  "notes": "Mensajes rápidos como tarjetas sobre el mapa, mensaje «Actualiza la app» que abre la actualización, etiqueta de lugar y tiempo sobre el móvil seleccionado, y versión instalada visible."
+  "code": 31,
+  "name": "2.11",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/5e977a8f7f6b16a460c6b43e4b69fb64735c14c0/DondeEstan-2.11.apk",
+  "sha256": "e5264986ddd07361ec62ba41797d122c3f634bd5ccb1fcc11879226520bac9be",
+  "size": 6203384,
+  "notes": "Un padre puede actualizar la app de otro móvil en remoto, y zonas más pequeñas (radio desde 30 m, editables, con detección mejorada)."
 }
