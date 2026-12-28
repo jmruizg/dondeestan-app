@@ -1,8 +1,8 @@
 {
-  "code": 26,
-  "name": "2.6",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-2.6.apk",
-  "sha256": "479c995e057bf99003925c9e3b8f963a5201b54cd1fd4e3cafac2dff5894f3e1",
-  "size": 6192220,
-  "notes": "El SOS graba un clip corto de audio que los padres pueden escuchar; pide permiso de micrófono."
+  "code": 27,
+  "name": "2.7",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-2.7.apk",
+  "sha256": "e3113127631af46e5e846db1b9b01979ee981cc6a90296b99946122254f274ba",
+  "size": 6193292,
+  "notes": "El audio del SOS: pide el permiso al abrir, confirma sin sonido (solo vibra) y graba desde el servicio para que no se corte al bloquear."
 }
