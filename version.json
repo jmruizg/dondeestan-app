@@ -1,8 +1,8 @@
 {
-  "code": 27,
-  "name": "2.7",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-2.7.apk",
-  "sha256": "e3113127631af46e5e846db1b9b01979ee981cc6a90296b99946122254f274ba",
-  "size": 6193292,
-  "notes": "El audio del SOS: pide el permiso al abrir, confirma sin sonido (solo vibra) y graba desde el servicio para que no se corte al bloquear."
+  "code": 28,
+  "name": "2.8",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-2.8.apk",
+  "sha256": "9272497d6ab36b52b9f602d1e04f6a872f64af87c18f40b0477c39d808918693",
+  "size": 6193132,
+  "notes": "Corrige el seguimiento tras un SOS (no se para aunque falte el micrófono) y, tras un SOS, pasa a tiempo real un rato."
 }
