@@ -1,8 +1,8 @@
 {
-  "code": 29,
-  "name": "2.9",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/078d461567d7012dbdb4b75b06ef1fa3a2e1b876/DondeEstan-2.9.apk",
-  "sha256": "70036d9b021caba5b22d5912b040fc4cb7aa58e911e22da40f1ebe70fc6b0b03",
-  "size": 6193332,
-  "notes": "Tras los 10 minutos de tiempo real de un SOS, el móvil vuelve solo a su modo normal para no gastar batería."
+  "code": 30,
+  "name": "2.10",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/f67580d0e673c4554f92ce5432b652a7df3d1579/DondeEstan-2.10.apk",
+  "sha256": "42bffd8cfc20d50a35ad53082df7190bcf3d26b44456eb4c049b4f8162dfe503",
+  "size": 6197052,
+  "notes": "Mensajes rápidos como tarjetas sobre el mapa, mensaje «Actualiza la app» que abre la actualización, etiqueta de lugar y tiempo sobre el móvil seleccionado, y versión instalada visible."
 }
