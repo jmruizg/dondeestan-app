@@ -1,8 +1,8 @@
 {
-  "code": 21,
-  "name": "2.1",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-2.1.apk",
-  "sha256": "7da0e710b5ef298a129e8f9c3d5398be59c1cdca7a9eb25f16886731848dc8af",
-  "size": 6180452,
-  "notes": "Globos que se solapan ahora separados y legibles, mensajes rápidos que suenan y vibran en silencio, y pantalla de ayuda de SOS y Acompáñame."
+  "code": 22,
+  "name": "2.2",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-2.2.apk",
+  "sha256": "652ec6e845f21f0cdd0189f1bcc5a12ec09254a517731e02c78721bfa2fdb2c7",
+  "size": 6180448,
+  "notes": "Los padres también pueden mandarse Acompáñame y SOS entre ellos, y más zoom inicial en el mapa."
 }
