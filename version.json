@@ -1,8 +1,8 @@
 {
-  "code": 23,
-  "name": "2.3",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-2.3.apk",
-  "sha256": "6336113a92d2711fd26d14629e3674fa1595b4e40d671aae2aab221a5dc1fb2a",
-  "size": 6186108,
-  "notes": "Zonas compartidas en la familia con wifi opcional, «Acompáñame» con zona de destino, y franjas horarias ordenadas y en vista gráfica."
+  "code": 24,
+  "name": "2.4",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-2.4.apk",
+  "sha256": "511d633865c41a487beb840a7a699641e0da66790a350407aa7a1147d2026041",
+  "size": 6187036,
+  "notes": "Con un móvil seleccionado, el mapa le sigue en directo y la línea del recorrido crece sola; el botón de centrar vuelve a seguirle."
 }
