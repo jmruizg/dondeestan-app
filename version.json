@@ -1,8 +1,8 @@
 {
-  "code": 19,
-  "name": "1.9",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-1.9.apk",
-  "sha256": "7b61118aadb0e1935b4d16f4d7f1830de77a5c51a85b7f3a069d7e485d09d160",
-  "size": 6175836,
-  "notes": "Cronología con mapas reales de OpenStreetMap, reproducción del trayecto con hora y velocidad, y resumen del día con el tiempo en cada lugar."
+  "code": 20,
+  "name": "2.0",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-2.0.apk",
+  "sha256": "2466d703fa0f64f9e9e68e4e01fbbce4dfc026fcfea58c60fccf243de96c6d0d",
+  "size": 6176324,
+  "notes": "Arreglado que la barra de Android tapaba los botones Acompáñame y SOS en el móvil del hijo."
 }
