@@ -1,8 +1,8 @@
 {
-  "code": 33,
-  "name": "2.13",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/3869ab88ee3b6f37c8068f6c261f152ee017dcc8/DondeEstan-2.13.apk",
-  "sha256": "26f426c7b4cfb526b1c5980d0f7561d51680ef76f090bca1532019991913f5c1",
-  "size": 6210632,
-  "notes": "Retoques del widget del padre (el botón de actualizar funciona siempre y se abre la app al tocar cualquier hueco)."
+  "code": 35,
+  "name": "2.15",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/e4ce79bee216e8e024062ae4518b718cc90e95a2/DondeEstan-2.15.apk",
+  "sha256": "4ce431f09bb0dd53a2a6de5daa5424f84f7a8b2b16055d696a1c260fd8a241da",
+  "size": 6215800,
+  "notes": "Cuidador temporal con permisos reforzados: comparte el acceso a niños concretos, con caducidad; puede hacer sonar, enviar mensajes y recibir SOS, nada más. El widget del padre muestra solo a los hijos."
 }
