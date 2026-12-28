@@ -1,8 +1,8 @@
 {
-  "code": 20,
-  "name": "2.0",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-2.0.apk",
-  "sha256": "2466d703fa0f64f9e9e68e4e01fbbce4dfc026fcfea58c60fccf243de96c6d0d",
-  "size": 6176324,
-  "notes": "Arreglado que la barra de Android tapaba los botones Acompáñame y SOS en el móvil del hijo."
+  "code": 21,
+  "name": "2.1",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/claude/project-thread-3kzii4/DondeEstan-2.1.apk",
+  "sha256": "7da0e710b5ef298a129e8f9c3d5398be59c1cdca7a9eb25f16886731848dc8af",
+  "size": 6180452,
+  "notes": "Globos que se solapan ahora separados y legibles, mensajes rápidos que suenan y vibran en silencio, y pantalla de ayuda de SOS y Acompáñame."
 }
