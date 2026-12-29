@@ -1,8 +1,8 @@
 {
-  "code": 39,
-  "name": "2.19",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/dbe3b22fa2ebebdb13bc1d6aeebb52b71654572f/DondeEstan-2.19.apk",
-  "sha256": "a41c50674c42e7ef08b85db3ab661f2f611dd9a41f110eb1e1a1c3cb3d2b7105",
-  "size": 6220728,
-  "notes": "Botón para ver a toda la familia en el mapa, carteles de zonas más visibles, y al abrir la app se pide la posición de todos."
+  "code": 40,
+  "name": "2.20",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/9dc9f930d96434125bd5165a4f42a8d4edb5b936/DondeEstan-2.20.apk",
+  "sha256": "d6e8d0c36b97ba117878e87105b06591aa7218f72a0e656ca9755df5edd6ab8e",
+  "size": 6220868,
+  "notes": "El botón de ver a toda la familia ya no se acerca demasiado: tiene un tope de zoom."
 }
