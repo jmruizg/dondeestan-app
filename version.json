@@ -1,8 +1,8 @@
 {
-  "code": 36,
-  "name": "2.16",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/4f685cc738b1631c16eb1eb70607a0c11421140d/DondeEstan-2.16.apk",
-  "sha256": "1217c5f750ec939b2d99a782abcc62fa3be6c216da0f93fc9f32a523808e86f8",
-  "size": 6219616,
-  "notes": "Más modos de seguimiento (1, 2 y 10 min), botón para actualizar a todos, ranking de pasos, distancias en gráfico, estilos de mapa (claro, oscuro, satélite, relieve) y aviso cuando alguien se queda un rato en el mismo sitio."
+  "code": 37,
+  "name": "2.17",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/bc42ea890e940e55cb44b0c6a07a709380633e60/DondeEstan-2.17.apk",
+  "sha256": "488e33e04e5db98d5f9eaf957b3b4f37a89d73e9d3b9f3374fe4cd1dd21278e4",
+  "size": 6219692,
+  "notes": "Arreglados los estilos de mapa (claro, oscuro, relieve) con mapas sin clave; nuevo estilo Calles."
 }
