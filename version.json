@@ -1,8 +1,8 @@
 {
-  "code": 41,
-  "name": "2.21",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/6212c7d4965c6d0f0b1596da49312dfb60bc6b5b/DondeEstan-2.21.apk",
-  "sha256": "0e9f7cff3eb8edf2437b08d12a52b9d1c0e1650bcd57e022827733d63f5de4ce",
-  "size": 6220960,
-  "notes": "El recorrido de un adulto solo lo ve él mismo. Se indica cuando un móvil está cargando, junto a la batería."
+  "code": 42,
+  "name": "2.22",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/9b96de738e1008424b670406dc60178b8e5d527a/DondeEstan-2.22.apk",
+  "sha256": "74b760c358386fd0ec41dde21a04a0494e6a668bbfd8b37f75994416122ed783",
+  "size": 6221732,
+  "notes": "Por defecto los hermanos no ven el recorrido de los demás; un ajuste de los padres permite activarlo."
 }
