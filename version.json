@@ -1,8 +1,8 @@
 {
-  "code": 37,
-  "name": "2.17",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/bc42ea890e940e55cb44b0c6a07a709380633e60/DondeEstan-2.17.apk",
-  "sha256": "488e33e04e5db98d5f9eaf957b3b4f37a89d73e9d3b9f3374fe4cd1dd21278e4",
-  "size": 6219692,
-  "notes": "Arreglados los estilos de mapa (claro, oscuro, relieve) con mapas sin clave; nuevo estilo Calles."
+  "code": 38,
+  "name": "2.18",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/f190d809a5fc78de4b8c6ca2a004908af03d4381/DondeEstan-2.18.apk",
+  "sha256": "494d002e422e637473931fd3e474cc8a4896aee86bbbde0a7ef49254314c74d0",
+  "size": 6220128,
+  "notes": "Menú de opciones organizado por apartados."
 }
