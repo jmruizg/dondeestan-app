@@ -1,8 +1,8 @@
 {
-  "code": 40,
-  "name": "2.20",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/9dc9f930d96434125bd5165a4f42a8d4edb5b936/DondeEstan-2.20.apk",
-  "sha256": "d6e8d0c36b97ba117878e87105b06591aa7218f72a0e656ca9755df5edd6ab8e",
-  "size": 6220868,
-  "notes": "El botón de ver a toda la familia ya no se acerca demasiado: tiene un tope de zoom."
+  "code": 41,
+  "name": "2.21",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/6212c7d4965c6d0f0b1596da49312dfb60bc6b5b/DondeEstan-2.21.apk",
+  "sha256": "0e9f7cff3eb8edf2437b08d12a52b9d1c0e1650bcd57e022827733d63f5de4ce",
+  "size": 6220960,
+  "notes": "El recorrido de un adulto solo lo ve él mismo. Se indica cuando un móvil está cargando, junto a la batería."
 }
