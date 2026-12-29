@@ -1,8 +1,8 @@
 {
-  "code": 38,
-  "name": "2.18",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/f190d809a5fc78de4b8c6ca2a004908af03d4381/DondeEstan-2.18.apk",
-  "sha256": "494d002e422e637473931fd3e474cc8a4896aee86bbbde0a7ef49254314c74d0",
-  "size": 6220128,
-  "notes": "Menú de opciones organizado por apartados."
+  "code": 39,
+  "name": "2.19",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/dbe3b22fa2ebebdb13bc1d6aeebb52b71654572f/DondeEstan-2.19.apk",
+  "sha256": "a41c50674c42e7ef08b85db3ab661f2f611dd9a41f110eb1e1a1c3cb3d2b7105",
+  "size": 6220728,
+  "notes": "Botón para ver a toda la familia en el mapa, carteles de zonas más visibles, y al abrir la app se pide la posición de todos."
 }
