@@ -1,8 +1,8 @@
 {
-  "code": 35,
-  "name": "2.15",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/e4ce79bee216e8e024062ae4518b718cc90e95a2/DondeEstan-2.15.apk",
-  "sha256": "4ce431f09bb0dd53a2a6de5daa5424f84f7a8b2b16055d696a1c260fd8a241da",
-  "size": 6215800,
-  "notes": "Cuidador temporal con permisos reforzados: comparte el acceso a niños concretos, con caducidad; puede hacer sonar, enviar mensajes y recibir SOS, nada más. El widget del padre muestra solo a los hijos."
+  "code": 36,
+  "name": "2.16",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/4f685cc738b1631c16eb1eb70607a0c11421140d/DondeEstan-2.16.apk",
+  "sha256": "1217c5f750ec939b2d99a782abcc62fa3be6c216da0f93fc9f32a523808e86f8",
+  "size": 6219616,
+  "notes": "Más modos de seguimiento (1, 2 y 10 min), botón para actualizar a todos, ranking de pasos, distancias en gráfico, estilos de mapa (claro, oscuro, satélite, relieve) y aviso cuando alguien se queda un rato en el mismo sitio."
 }
