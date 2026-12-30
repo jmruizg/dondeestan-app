@@ -1,8 +1,8 @@
 {
-  "code": 42,
-  "name": "2.22",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/9b96de738e1008424b670406dc60178b8e5d527a/DondeEstan-2.22.apk",
-  "sha256": "74b760c358386fd0ec41dde21a04a0494e6a668bbfd8b37f75994416122ed783",
-  "size": 6221732,
-  "notes": "Por defecto los hermanos no ven el recorrido de los demás; un ajuste de los padres permite activarlo."
+  "code": 43,
+  "name": "2.23",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/07b4f881bf4523a518656a5d5bfb0e3649ef56b4/DondeEstan-2.23.apk",
+  "sha256": "cabd32a83a6677a9234a066bf17f25b3046e556ef22ed1e3c7be3cb66cbecafa",
+  "size": 6224368,
+  "notes": "Botón para mostrar u ocultar los trayectos (ocultos por defecto) y repaso de permisos en Opciones."
 }
