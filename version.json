@@ -1,8 +1,8 @@
 {
-  "code": 43,
-  "name": "2.23",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/07b4f881bf4523a518656a5d5bfb0e3649ef56b4/DondeEstan-2.23.apk",
-  "sha256": "cabd32a83a6677a9234a066bf17f25b3046e556ef22ed1e3c7be3cb66cbecafa",
-  "size": 6224368,
-  "notes": "Botón para mostrar u ocultar los trayectos (ocultos por defecto) y repaso de permisos en Opciones."
+  "code": 44,
+  "name": "2.24",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/2a699f8b1fc2827cf075eb7e68eaa1d007706405/DondeEstan-2.24.apk",
+  "sha256": "6ad4301cd6ff449e952a9351e70520feed05fabbb0579681592a44f404fd4869",
+  "size": 6224688,
+  "notes": "Arreglado el nombre de la wifi, que a veces mostraba una red antigua."
 }
