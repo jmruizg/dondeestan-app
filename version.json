@@ -1,8 +1,8 @@
 {
-  "code": 44,
-  "name": "2.24",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/2a699f8b1fc2827cf075eb7e68eaa1d007706405/DondeEstan-2.24.apk",
-  "sha256": "6ad4301cd6ff449e952a9351e70520feed05fabbb0579681592a44f404fd4869",
-  "size": 6224688,
-  "notes": "Arreglado el nombre de la wifi, que a veces mostraba una red antigua."
+  "code": 45,
+  "name": "2.25",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/5e73d4be93bc1fe33f682d4f63f6e739727e4fc0/DondeEstan-2.25.apk",
+  "sha256": "f2d3e39dc3022ea72e860ab31b43fce2af15aaeaaca1ea3d609bb8fd169f373d",
+  "size": 6225456,
+  "notes": "Al seleccionar un móvil, nueva opción «Cómo llegar» que abre el navegador hacia su última posición."
 }
