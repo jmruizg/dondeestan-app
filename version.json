@@ -1,8 +1,8 @@
 {
-  "code": 47,
-  "name": "2.27",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/19276ce222e635679a4d3aefadb8c854fc7dfcfc/DondeEstan-2.27.apk",
-  "sha256": "0444c539b97f1a5f1a4c64f98c9108f49a70bdbccc156e12e58bdab0e6ac7316",
-  "size": 6227704,
-  "notes": "Los móviles de los hijos ya tienen menú de opciones (solo ajustes de su propio móvil) y no reciben avisos de llegada/salida de zona."
+  "code": 48,
+  "name": "2.28",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/57349ef19fdbd31b6b9c29d2e844c9cbc8823490/DondeEstan-2.28.apk",
+  "sha256": "a3bf211324a7201776c7682ea5b10ae2bb61e902f2d96d46bb83a6df199b33af",
+  "size": 6230332,
+  "notes": "La posición muestra el comercio o sitio más cercano además de la calle (también en el widget). Se quita la zona duplicada en el móvil del hijo y este puede ver la familia."
 }
