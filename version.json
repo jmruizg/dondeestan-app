@@ -1,8 +1,8 @@
 {
-  "code": 48,
-  "name": "2.28",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/57349ef19fdbd31b6b9c29d2e844c9cbc8823490/DondeEstan-2.28.apk",
-  "sha256": "a3bf211324a7201776c7682ea5b10ae2bb61e902f2d96d46bb83a6df199b33af",
-  "size": 6230332,
-  "notes": "La posición muestra el comercio o sitio más cercano además de la calle (también en el widget). Se quita la zona duplicada en el móvil del hijo y este puede ver la familia."
+  "code": 49,
+  "name": "2.29",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/7538d3ccb7e26dc3923cf6b35a8ba5bc3a503d9b/DondeEstan-2.29.apk",
+  "sha256": "e446f0d9fa8ed141be3db0a4cd82f722a6ac2ad2184e0f4508721f95127ccf91",
+  "size": 6232612,
+  "notes": "Dentro de una zona ahora también se ve la dirección. El comercio más cercano se busca por cercanía real (Overpass de OpenStreetMap), más acertado que antes."
 }
