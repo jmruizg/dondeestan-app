@@ -1,8 +1,8 @@
 {
-  "code": 46,
-  "name": "2.26",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/3557ab22589e2464a085c664840b2ac0d99332a0/DondeEstan-2.26.apk",
-  "sha256": "cc346d4ad56c1028ce466abf2edbb7da053c4232f471c58e5265d00f9df6e950",
-  "size": 6226772,
-  "notes": "Nuevo diseño: al seleccionar un móvil, sus datos y acciones salen en una ficha flotante que se puede ocultar; el panel de abajo es siempre el de tu móvil (Acompáñame · SOS · ?)."
+  "code": 47,
+  "name": "2.27",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/19276ce222e635679a4d3aefadb8c854fc7dfcfc/DondeEstan-2.27.apk",
+  "sha256": "0444c539b97f1a5f1a4c64f98c9108f49a70bdbccc156e12e58bdab0e6ac7316",
+  "size": 6227704,
+  "notes": "Los móviles de los hijos ya tienen menú de opciones (solo ajustes de su propio móvil) y no reciben avisos de llegada/salida de zona."
 }
