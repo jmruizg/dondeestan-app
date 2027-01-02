@@ -1,8 +1,8 @@
 {
-  "code": 57,
-  "name": "2.37",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/a25058cad8ed2232514b73199748e54364f1c1f8/DondeEstan-2.37.apk",
-  "sha256": "22050873ed2113430405bea9f7c192d1afb8634c705f23d8df33283549481b47",
-  "size": 6311855,
-  "notes": "Mejoras en el tiempo de uso del móvil."
+  "code": 58,
+  "name": "2.38",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/5136dcc26e943ff90797b4bf0b51d95378b38fb4/DondeEstan-2.38.apk",
+  "sha256": "f11d50373b616dc7cb193f66088fd74406cdf3e208bfd60586699a42c028803d",
+  "size": 6314175,
+  "notes": "Más ajustes de privacidad, menús reordenados y mejoras visuales."
 }
