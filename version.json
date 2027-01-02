@@ -1,8 +1,8 @@
 {
-  "code": 52,
-  "name": "2.32",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/b270847dbbb351c5e7519114d74b461e56059286/DondeEstan-2.32.apk",
-  "sha256": "09ffe277620e88ed8a5a9fc1cbc7bcbb6fd6da2d328c7181bd969141827df6f8",
-  "size": 6239268,
-  "notes": "Nueva pantalla de entrada: un resumen con todos los miembros. Toca a uno para verlo en el mapa, o abre el reloj mágico. Acompáñame y SOS siempre a mano."
+  "code": 53,
+  "name": "2.33",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/ad89c0ec2a2a759e0899cc1ed47a9d215260720b/DondeEstan-2.33.apk",
+  "sha256": "684768698bc4876f9b08507da2a0e838dddf4f7848e4602ecb30c91226236972",
+  "size": 6239488,
+  "notes": "Resumen fiel al boceto: tarjeta ámbar «Sin noticias desde las…» con la batería de esa hora, y Acompáñame y SOS también para los padres. Iconos de transporte (🚗 coche, 🚌 bus)."
 }
