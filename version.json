@@ -1,8 +1,8 @@
 {
-  "code": 54,
-  "name": "2.34",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/30863c56db9cafd21e8e88b592ef009ebd7d5afa/DondeEstan-2.34.apk",
-  "sha256": "c066ca1ff970ccdfc01231a7b0b3cf00982f58f06187d34acb77034d86b53ea9",
-  "size": 6306491,
-  "notes": "El medio de transporte se detecta mejor (a pie, bici o en vehículo) con bajo consumo, y distingue el autobús. Cada tarjeta del resumen indica desde cuándo está la persona en el sitio."
+  "code": 55,
+  "name": "2.35",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/4971c2edc3e80fce21cb91cc8942623f426f775f/DondeEstan-2.35.apk",
+  "sha256": "313b34fcf6c05f807ca61a3bf6b4b30218667e34f61dc13e40d8717faa4a9929",
+  "size": 6308483,
+  "notes": "Nueva pantalla de entrada: Familia y Mapa van por separado, con una barra abajo para cambiar entre ellas y tener Acompáñame y SOS a mano. El reloj mágico está arriba, junto al menú, y el mapa queda más despejado."
 }
