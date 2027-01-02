@@ -1,8 +1,8 @@
 {
-  "code": 56,
-  "name": "2.36",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/17abc507b162fafa2dd625feca477a5aebb469ec/DondeEstan-2.36.apk",
-  "sha256": "a1bc03cd81bc50734cac99eb1f75c90e19cbdb1a03fd99b2ebf65826e0d9167f",
-  "size": 6311531,
-  "notes": "Los padres pueden ver el tiempo de uso del móvil de cada miembro."
+  "code": 57,
+  "name": "2.37",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/a25058cad8ed2232514b73199748e54364f1c1f8/DondeEstan-2.37.apk",
+  "sha256": "22050873ed2113430405bea9f7c192d1afb8634c705f23d8df33283549481b47",
+  "size": 6311855,
+  "notes": "Mejoras en el tiempo de uso del móvil."
 }
