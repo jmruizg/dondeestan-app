@@ -1,8 +1,8 @@
 {
-  "code": 53,
-  "name": "2.33",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/ad89c0ec2a2a759e0899cc1ed47a9d215260720b/DondeEstan-2.33.apk",
-  "sha256": "684768698bc4876f9b08507da2a0e838dddf4f7848e4602ecb30c91226236972",
-  "size": 6239488,
-  "notes": "Resumen fiel al boceto: tarjeta ámbar «Sin noticias desde las…» con la batería de esa hora, y Acompáñame y SOS también para los padres. Iconos de transporte (🚗 coche, 🚌 bus)."
+  "code": 54,
+  "name": "2.34",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/30863c56db9cafd21e8e88b592ef009ebd7d5afa/DondeEstan-2.34.apk",
+  "sha256": "c066ca1ff970ccdfc01231a7b0b3cf00982f58f06187d34acb77034d86b53ea9",
+  "size": 6306491,
+  "notes": "El medio de transporte se detecta mejor (a pie, bici o en vehículo) con bajo consumo, y distingue el autobús. Cada tarjeta del resumen indica desde cuándo está la persona en el sitio."
 }
