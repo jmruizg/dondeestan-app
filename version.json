@@ -1,8 +1,8 @@
 {
-  "code": 55,
-  "name": "2.35",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/4971c2edc3e80fce21cb91cc8942623f426f775f/DondeEstan-2.35.apk",
-  "sha256": "313b34fcf6c05f807ca61a3bf6b4b30218667e34f61dc13e40d8717faa4a9929",
-  "size": 6308483,
-  "notes": "Nueva pantalla de entrada: Familia y Mapa van por separado, con una barra abajo para cambiar entre ellas y tener Acompáñame y SOS a mano. El reloj mágico está arriba, junto al menú, y el mapa queda más despejado."
+  "code": 56,
+  "name": "2.36",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/17abc507b162fafa2dd625feca477a5aebb469ec/DondeEstan-2.36.apk",
+  "sha256": "a1bc03cd81bc50734cac99eb1f75c90e19cbdb1a03fd99b2ebf65826e0d9167f",
+  "size": 6311531,
+  "notes": "Los padres pueden ver el tiempo de uso del móvil de cada miembro."
 }
