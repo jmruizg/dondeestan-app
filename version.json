@@ -1,8 +1,8 @@
 {
-  "code": 51,
-  "name": "2.31",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/4fe309ab272af8893507b1508408e4538b95b25f/DondeEstan-2.31.apk",
-  "sha256": "1b88364232b4ceec2bf4fca365e03aa764269b68f90a53d20b1680013e9f1dd3",
-  "size": 6237936,
-  "notes": "Nuevo reloj mágico que muestra a cada miembro en su sector (zonas, Viajando, De camino, Escondido). En los móviles de los hijos se ocultan batería y wifi de todos. Nuevo botón «Ver ambiente en Google Maps»."
+  "code": 52,
+  "name": "2.32",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/b270847dbbb351c5e7519114d74b461e56059286/DondeEstan-2.32.apk",
+  "sha256": "09ffe277620e88ed8a5a9fc1cbc7bcbb6fd6da2d328c7181bd969141827df6f8",
+  "size": 6239268,
+  "notes": "Nueva pantalla de entrada: un resumen con todos los miembros. Toca a uno para verlo en el mapa, o abre el reloj mágico. Acompáñame y SOS siempre a mano."
 }
