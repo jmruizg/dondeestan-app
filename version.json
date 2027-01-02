@@ -1,8 +1,8 @@
 {
-  "code": 49,
-  "name": "2.29",
-  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/7538d3ccb7e26dc3923cf6b35a8ba5bc3a503d9b/DondeEstan-2.29.apk",
-  "sha256": "e446f0d9fa8ed141be3db0a4cd82f722a6ac2ad2184e0f4508721f95127ccf91",
-  "size": 6232612,
-  "notes": "Dentro de una zona ahora también se ve la dirección. El comercio más cercano se busca por cercanía real (Overpass de OpenStreetMap), más acertado que antes."
+  "code": 50,
+  "name": "2.30",
+  "url": "https://raw.githubusercontent.com/jmruizg/dondeestan-app/8f230af607ab9cf1115de44b269c6a875aa636db/DondeEstan-2.30.apk",
+  "sha256": "8d3eb9664dee53204f298b29462b473a4e478a73d386ad7a8938652ef5717c83",
+  "size": 6233792,
+  "notes": "Vuelve a verse el nombre de la wifi. Los datos antiguos se marcan en gris. El seguimiento se reanuda solo si el sistema lo detiene. No se crean zonas repetidas."
 }
